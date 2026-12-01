@@ -1,0 +1,25 @@
+# AP2 — Aprendizado de Máquina | Previsão de demanda de bicicletas
+# Versões exatas usadas para gerar os resultados e o previsoes_teste.csv entregues (Python 3.13).
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Compatibilidade: o notebook também roda com pandas>=2.2, numpy>=2.1, scikit-learn>=1.6
+# (ambiente típico do Google Colab). Nesse caso as métricas mudam só na 3ª casa decimal
+# e as previsões diferem em média 0,2 bicicleta/hora, por diferenças internas do
+# HistGradientBoosting entre versões; as conclusões não mudam.
+
+# Instruções de execução
+# 1. Organize a pasta assim:
+#      AP2_Enzo_Guedes_Machine_Learning_Bicicletas.ipynb
+#      requirements.txt
+#      dados/base_alunos.csv
+#      dados/teste_features_sem_alvo.csv
+# 2. Instale as dependências:
+#      python -m pip install -r requirements.txt
+# 3. Execute o notebook do início ao fim (gera previsoes_teste.csv na mesma pasta):
+#      ou abra no Google Colab e use "Executar tudo" (no Colab, envie os dois CSVs
+#    para uma pasta "dados/" ao lado do notebook).
+# Tempo aproximado de execução: 2 a 3 minutos.
